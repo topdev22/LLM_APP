@@ -1,4 +1,4 @@
-# **Slide AI Search App**
+# **Slides AI Search App**
 
 ## **Overview**
 
